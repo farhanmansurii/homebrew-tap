@@ -1,6 +1,6 @@
 cask "aorta" do
-  version "0.1.1"
-  sha256 "574bb839d6b0cc441882cf9ecdf94779af9760544583033b59f6aa68b9abca63"
+  version "0.1.2"
+  sha256 "768ab9988508f659ff88ab0fc560b8e0cf102ff4d968a2e7e6b6e9f3ae570cdd"
 
   url "https://github.com/farhanmansurii/aorta/releases/download/v#{version}/Aorta-#{version}.zip"
   name "Aorta"

@@ -18,7 +18,7 @@ cask "aorta" do
 
   # Shows the permissions at the first install, and brings Cmd+Tab back after an upgrade.
   postflight_steps do
-    run "/usr/bin/open", args: ["#{appdir}/Aorta.app"], must_succeed: false
+    run "/usr/bin/open", args: ["{{appdir}}/Aorta.app"], must_succeed: false
   end
 
   # Aorta has to end before its program is replaced, so that Cmd+Tab goes back to macOS. `quit:` would do the same, but
